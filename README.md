@@ -96,18 +96,3 @@ A brutalist-minimalist personal site showcasing my background and work.
 </p>
 
 <br/>
-
-### 📊 GitHub Stats
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=issamenas&show_icons=true&hide_border=true&title_color=000000&text_color=1a1a1a&icon_color=000000&bg_color=00000000" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com/?user=issamenas&hide_border=true&background=00000000&stroke=000000&ring=000000&fire=000000&currStreakLabel=000000&sideLabels=1a1a1a&dates=1a1a1a" alt="GitHub streak" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=issamenas&layout=compact&hide_border=true&title_color=000000&text_color=1a1a1a&bg_color=00000000" alt="Top languages" />
-</p>
-
-<br/>
-
-<p align="center"><i>Building one normalized dataset at a time.</i></p>
