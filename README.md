@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Issam Menas 👋</h1>
+<h1 align="center">Hi, I'm Issam Menas</h1>
 <h3 align="center">AI & Data Science Engineer · Final-Year Student @ École Nationale Polytechnique d'Alger</h3>
 
 <p align="center">
@@ -13,37 +13,50 @@
 
 <br/>
 
-### 👨‍💻 About Me
+### About Me
 
 I'm a final-year engineering student specializing in **Data Science & AI (DSIA)**, focused on building practical **NLP, RAG, multi-agent, and computer vision** systems. During my internship at **CETELEX Technology**, I built an on-premise multi-agent AI assistant combining retrieval, text-to-SQL, and an ERP frontend — the kind of real-constraints, production-adjacent work I want to keep doing.
 
-- 🔭 Currently building **AI/NLP systems and document-generation pipelines**
-- 🌱 Currently deepening my knowledge of **LLMs, RAG, MLOps and production-ready AI systems**
-- 👯 Open to collaborating on **Computer Vision, NLP, LLM and applied AI projects**
-- 🤝 Looking for input on **scaling AI systems and shipping research ideas to production**
-- 💬 Ask me about **Python, ML/DL, Computer Vision, NLP, RAG or SQL**
-- 📫 Reach me at **issammmenas@gmail.com**
-- ⚡ Fun fact: trust me, **I normalized the data**
+- Currently building **AI/NLP systems and document-generation pipelines**
+- Deepening my knowledge of **LLMs, RAG, MLOps and production-ready AI systems**
+- Open to collaborating on **Computer Vision, NLP, LLM and applied AI projects**
+- Interested in **scaling AI systems and shipping research ideas to production**
+- Ask me about **Python, ML/DL, Computer Vision, NLP, RAG or SQL**
+- Reach me at **issammmenas@gmail.com**
+- Fun fact: trust me, **I normalized the data**
 
 <br/>
 
-### 🚀 Featured Projects
+### Featured Projects
 
-**🧩 On-Premise Multi-Agent AI System** — *CETELEX Technology Internship*
+**On-Premise Multi-Agent AI System** — *CETELEX Technology Internship*
 An on-prem AI assistant combining RAG, Text-to-SQL, and CrewAI-orchestrated agents behind an Odoo ERP frontend, tested against an automotive parts catalog.
 `Llama 3.1 (Ollama)` `LangChain` `CrewAI` `FAISS` `PostgreSQL`
 
-**🛰️ Autonomous Drone Surveillance Simulation** — *Group Project*
+**AgroVisor Algeria – AI-Powered Crop Advisory Platform** — *Full-Stack & Machine Learning Project*
+An AI-powered agricultural advisory platform that helps Algerian farmers identify profitable crops based on region, soil conditions, weather, and market indicators.
+- Trained and integrated three XGBoost models for crop price forecasting, yield estimation, and oversupply risk classification.
+- Built a recommendation engine that ranks crops using predicted outcomes and risk thresholds.
+- Implemented a multilingual interface in Arabic, French, and English, including full right-to-left support for Arabic.
+- Integrated farm management, geospatial visualisation, and AI-generated contextual advice.
+`XGBoost` `Machine Learning` `Geospatial Analysis` `Arabic` `French` `English`
+
+**PDF Quiz Generator** — *NLP Project*
+A bilingual web application that extracts content from PDF documents and generates educational questions using rule-based NLP and optional AI-powered generation.
+[View repository](https://github.com/Issamenas/pdf-nlp-quiz-generator)
+`Python` `Flask` `spaCy` `NLTK` `Google Gemini`
+
+**Autonomous Drone Surveillance Simulation** — *Group Project*
 A simulated surveillance drone with real-time object detection, built on a PX4 flight stack over ROS2 and tested in Gazebo.
 `PX4` `ROS2` `Gazebo` `YOLOv8`
 
-**🌐 Personal Portfolio**
+**Personal Portfolio**
 A brutalist-minimalist personal site showcasing my background and work.
 `Next.js 14` `TypeScript` `Tailwind CSS` `Framer Motion`
 
 <br/>
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Languages**
 <p align="left">
