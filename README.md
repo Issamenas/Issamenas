@@ -2,10 +2,6 @@
 <h3 align="center">AI & Data Science Engineer · Final-Year Student @ École Nationale Polytechnique d'Alger</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=issamenas&label=Profile%20views&color=000000&style=flat" alt="profile views" />
-</p>
-
-<p align="center">
   <a href="https://portfolio-blond-beta-88.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/issam-menas"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:issammmenas@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
