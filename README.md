@@ -4,7 +4,6 @@ Lazy enough to automate it. Stubborn enough to finish it.
 
 I'm a final-year engineering student in Data Science and AI at École Nationale Polytechnique, Algiers. I like the part of the job that starts after the notebook works: connecting a model to a real system, for people who will actually use it.
 
-At Cetelex Technology, that meant a multi-agent assistant inside an Odoo ERP, running on-premise, so staff could query the company database in plain language.
 
 ### Selected work
 
