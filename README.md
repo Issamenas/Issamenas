@@ -17,8 +17,5 @@ I'm a final-year engineering student in Data Science and AI at École Nationale 
 
 Python, PyTorch, LangChain, CrewAI, PostgreSQL, Docker. TypeScript and Next.js when it needs a face.
 
-### Next
-
-I'm looking for a Master's in AI and Data Science starting September 2027.
 
 [Portfolio](https://issam-menas.vercel.app) · [LinkedIn](https://www.linkedin.com/in/issam-menas) · [issammmenas@gmail.com](mailto:issammmenas@gmail.com)
